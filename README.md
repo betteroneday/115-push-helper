@@ -8,5 +8,10 @@ https://betteroneday.github.io/115-push-helper/privacy.html
 
 ## GitHub Pages
 
-仓库 Pages 推荐使用 `GitHub Actions` 作为发布来源。推送到 `main` 后，`.github/workflows/pages.yml` 会只发布当前仓库中的静态文件。
+仓库 Pages 使用 `Deploy from a branch` 作为发布来源：
+
+- Branch：`main`
+- Folder：`/ (root)`
+
+推送到 `main` 后，GitHub Pages 会直接发布仓库根目录中的静态文件。
 115闪推-115网盘一键离线任务
